@@ -1,0 +1,36 @@
+{
+  "profile": {
+    "preferred_name": "A.",
+    "emergency_note": "If you are reading this, please take care of each other.",
+    "portrait_preferences": {
+      "tone": "warm",
+      "public": false
+    }
+  },
+  "accounts": [
+    {
+      "type": "instagram",
+      "username": "example_user",
+      "notes": "Request memorialization; do not share private DMs."
+    },
+    {
+      "type": "steam",
+      "id": "STEAM_0:1:000000",
+      "notes": "Library access rules vary; consult platform policy."
+    }
+  ],
+  "works": [
+    {
+      "type": "writing",
+      "title": "Notes on curiosity",
+      "content": "Curiosity is a discipline. It is also a tenderness."
+    }
+  ],
+  "messages": [
+    {
+      "to": "family",
+      "title": "Letter",
+      "content": "Thank you for holding my story with kindness."
+    }
+  ]
+}
